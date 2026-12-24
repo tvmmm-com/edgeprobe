@@ -1,0 +1,4 @@
+# One CDN edge endpoint per line, host[:port]. Replace with your own.
+cdn.example.com:443
+edge-eu.example.com:443
+edge-apac.example.com:443
